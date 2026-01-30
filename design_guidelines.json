@@ -1,0 +1,164 @@
+{
+  "design_system": {
+    "identity": {
+      "name": "ClayChat",
+      "persona": "E1: The Anti-AI Designer",
+      "aesthetic": "Soft Utility Claymorphism",
+      "description": "A tactile, friendly, and highly accessible chat interface that breaks the flat-design monotony with soft 3D volumes and inflated surfaces."
+    },
+    "typography": {
+      "font_family": {
+        "headings": "Nunito, sans-serif",
+        "body": "Mulish, sans-serif",
+        "mono": "JetBrains Mono, monospace"
+      },
+      "weights": {
+        "headings": "700",
+        "body": "500",
+        "bold": "800"
+      },
+      "scale": {
+        "h1": "text-4xl md:text-5xl tracking-tight",
+        "h2": "text-3xl tracking-tight",
+        "h3": "text-2xl font-bold",
+        "body": "text-base leading-relaxed",
+        "caption": "text-sm font-medium opacity-70"
+      },
+      "import_url": "https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Mulish:wght@400;500;700&family=Nunito:wght@600;700;800&display=swap"
+    },
+    "colors": {
+      "palette": {
+        "light": {
+          "background": "hsl(210, 20%, 94%)",
+          "foreground": "hsl(210, 20%, 20%)",
+          "card": "hsl(210, 20%, 96%)",
+          "primary": "hsl(250, 85%, 65%)",
+          "primary_foreground": "hsl(0, 0%, 100%)",
+          "secondary": "hsl(180, 40%, 90%)",
+          "accent": "hsl(340, 85%, 65%)",
+          "muted": "hsl(210, 10%, 85%)",
+          "border": "hsl(210, 10%, 80%)"
+        },
+        "dark": {
+          "background": "hsl(220, 20%, 12%)",
+          "foreground": "hsl(220, 10%, 90%)",
+          "card": "hsl(220, 20%, 16%)",
+          "primary": "hsl(250, 85%, 70%)",
+          "primary_foreground": "hsl(0, 0%, 100%)",
+          "secondary": "hsl(220, 20%, 20%)",
+          "accent": "hsl(340, 85%, 70%)",
+          "muted": "hsl(220, 10%, 25%)",
+          "border": "hsl(220, 10%, 25%)"
+        }
+      },
+      "usage": {
+        "primary": "Send buttons, active states, own messages",
+        "secondary": "Sidebar background, received messages",
+        "accent": "Notification badges, destructive actions",
+        "background": "Main app canvas"
+      }
+    },
+    "visual_enhancers": {
+      "shadows": {
+        "clay_card_light": "8px 8px 16px 0px rgba(163, 177, 198, 0.6), -8px -8px 16px 0px rgba(255, 255, 255, 0.8), inset 2px 2px 4px 0px rgba(255, 255, 255, 0.5), inset -2px -2px 4px 0px rgba(163, 177, 198, 0.2)",
+        "clay_card_dark": "8px 8px 16px 0px rgba(0, 0, 0, 0.4), -4px -4px 12px 0px rgba(255, 255, 255, 0.05), inset 2px 2px 4px 0px rgba(255, 255, 255, 0.05), inset -2px -2px 4px 0px rgba(0, 0, 0, 0.4)",
+        "clay_pressed_light": "inset 6px 6px 12px 0px rgba(163, 177, 198, 0.6), inset -6px -6px 12px 0px rgba(255, 255, 255, 0.8)",
+        "clay_pressed_dark": "inset 6px 6px 12px 0px rgba(0, 0, 0, 0.6), inset -6px -6px 12px 0px rgba(255, 255, 255, 0.05)",
+        "floating": "0 20px 40px -10px rgba(0,0,0,0.15)"
+      },
+      "border_radius": {
+        "base": "1.5rem",
+        "bubble": "1.2rem",
+        "button": "9999px"
+      },
+      "glass": {
+        "backdrop_blur": "backdrop-blur-xl",
+        "bg_opacity": "bg-white/30 dark:bg-black/30",
+        "border": "border border-white/20"
+      }
+    },
+    "layout": {
+      "grid_system": "grid grid-cols-1 md:grid-cols-[380px_1fr] h-screen overflow-hidden",
+      "spacing": {
+        "container_padding": "p-6 md:p-8",
+        "gap_standard": "gap-6",
+        "gap_loose": "gap-8"
+      },
+      "z_index": {
+        "modal": "z-50",
+        "dropdown": "z-40",
+        "sticky": "z-30",
+        "floating": "z-20"
+      }
+    },
+    "components": {
+      "buttons": {
+        "primary": "bg-primary text-primary-foreground shadow-[8px_8px_16px_0px_rgba(0,0,0,0.15),inset_-2px_-2px_4px_0px_rgba(0,0,0,0.2),inset_2px_2px_4px_0px_rgba(255,255,255,0.4)] hover:scale-[1.02] active:scale-[0.98] transition-all duration-200 rounded-full font-bold px-8 py-3",
+        "secondary": "bg-secondary text-secondary-foreground shadow-[6px_6px_12px_0px_rgba(0,0,0,0.1),inset_-1px_-1px_2px_0px_rgba(0,0,0,0.1),inset_1px_1px_2px_0px_rgba(255,255,255,0.3)] hover:bg-secondary/80 rounded-full font-medium px-6 py-2"
+      },
+      "inputs": {
+        "default": "bg-background shadow-[inset_4px_4px_8px_0px_rgba(0,0,0,0.1),inset_-4px_-4px_8px_0px_rgba(255,255,255,0.5)] dark:shadow-[inset_4px_4px_8px_0px_rgba(0,0,0,0.4),inset_-4px_-4px_8px_0px_rgba(255,255,255,0.05)] rounded-2xl border-none px-6 py-4 focus:ring-2 focus:ring-primary/50 transition-all"
+      },
+      "cards": {
+        "base": "bg-card rounded-3xl p-6 shadow-[8px_8px_16px_0px_rgba(0,0,0,0.05),-8px_-8px_16px_0px_rgba(255,255,255,0.8),inset_2px_2px_4px_0px_rgba(255,255,255,0.5),inset_-2px_-2px_4px_0px_rgba(0,0,0,0.05)] dark:shadow-[8px_8px_16px_0px_rgba(0,0,0,0.4),-4px_-4px_12px_0px_rgba(255,255,255,0.05),inset_2px_2px_4px_0px_rgba(255,255,255,0.05),inset_-2px_-2px_4px_0px_rgba(0,0,0,0.4)]"
+      },
+      "chat_bubbles": {
+        "sent": "bg-primary text-primary-foreground rounded-2xl rounded-tr-sm p-4 shadow-md max-w-[80%]",
+        "received": "bg-card text-card-foreground rounded-2xl rounded-tl-sm p-4 shadow-[4px_4px_8px_0px_rgba(0,0,0,0.05)] max-w-[80%]"
+      }
+    },
+    "assets": {
+      "avatars": [
+        {
+          "url": "https://images.unsplash.com/photo-1579171817110-e4aa2d543305?crop=entropy&cs=srgb&fm=jpg&q=85",
+          "alt": "Professional woman in orange jacket",
+          "category": "user_avatar"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1599242460737-5174dba06145?crop=entropy&cs=srgb&fm=jpg&q=85",
+          "alt": "Smiling man in gray tank top",
+          "category": "user_avatar"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1605298046196-e205d0d699d7?crop=entropy&cs=srgb&fm=jpg&q=85",
+          "alt": "Man in red hoodie",
+          "category": "user_avatar"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1745434159123-4908d0b9df94?crop=entropy&cs=srgb&fm=jpg&q=85",
+          "alt": "Smiling woman portrait",
+          "category": "user_avatar"
+        }
+      ],
+      "backgrounds": [
+        {
+          "url": "https://images.unsplash.com/photo-1727440297052-d49195b3dfb0?crop=entropy&cs=srgb&fm=jpg&q=85",
+          "alt": "Yellow abstract clay shape",
+          "category": "auth_background"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1733395445556-de9323e37a00?crop=entropy&cs=srgb&fm=jpg&q=85",
+          "alt": "Wavy clay pattern",
+          "category": "chat_background_pattern"
+        }
+      ]
+    },
+    "instructions_to_main_agent": [
+      "1. INSTALL FONTS: Add the Google Fonts import to index.css immediately.",
+      "2. CONFIGURE TAILWIND: Update tailwind.config.js with the provided colors and border radius. Add a custom plugin or utility for the complex clay shadows.",
+      "3. CSS VARIABLES: Replace the contents of index.css :root with the provided HSL values.",
+      "4. COMPONENT OVERRIDES: When using Shadcn components, heavily override their styles. Remove default borders and replace them with the 'clay_card' shadow classes.",
+      "5. LAYOUT: Implement the 'WhatsApp-like' layout but with floating clay containers. The sidebar should be a clay card, and the chat area another clay card, separated by a gap.",
+      "6. INTERACTION: Buttons must have a 'pressed' state using the 'clay_pressed' shadow on active/click.",
+      "7. SCROLLBARS: Hide default scrollbars and use a thin, rounded custom scrollbar that matches the clay aesthetic.",
+      "8. DATA-TESTID: Ensure every interactive element has a data-testid attribute."
+    ],
+    "universal_guidelines": [
+      "Avoid generic flat design. Every surface should feel like it has volume.",
+      "Use generous padding (p-6, p-8) inside clay cards to prevent content from feeling cramped.",
+      "Never use pure black (#000000). Use tinted dark greys/blues.",
+      "Ensure text contrast meets WCAG AA standards, especially on the soft pastel backgrounds.",
+      "Use 'sonner' for notifications with a clay style (white bg, soft shadow, rounded corners)."
+    ]
+  }
+}
